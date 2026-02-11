@@ -1,0 +1,24 @@
+body { text-align:center; font-family:sans-serif; }
+#puzzle {
+  width: 360px;
+  height: 360px;
+  margin: 20px auto;
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 2px;
+  background: #333;   /* 퍼즐판 배경 */
+  padding: 4px;
+}
+
+.tile {
+  background-image: url('puzzle.png');
+  background-size: 360px 360px;
+  border-radius: 6px;
+  cursor: pointer;
+  box-shadow: 0 2px 4px rgba(0,0,0,0.2);
+}
+
+.empty {
+  background: #f1f1f1;
+  border: 3px dashed #999;   /* ★ 빈칸 강조 */
+}
